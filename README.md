@@ -1,3 +1,4 @@
+![Tests](https://github.com/Darktau/ReentryGuard/actions/workflows/tests.yml/badge.svg)
 # ReentryGuard
 
 A lightweight, actor-based Swift utility for controlling re-entrancy and concurrent execution. Zero dependencies.
